@@ -7,8 +7,11 @@ Web application to solve the Water Tank Problem - Calculate units of water trapp
 ### 🌐 Try on Streamlit Cloud
 [![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://watertankproblem-ldkufrjegqdt3dmk4ym23f.streamlit.app/)
 
-### 🌍 Web Application (HTML/CSS/JS)
-Visit the interactive web demo: [Water Tank Problem Solver](https://akashbv6680.github.io/WaterTankProblem/)
+**Quick Links:**
+- 🚀 **Streamlit App:** [watertankproblem-ldkufrjegqdt3dmk4ym23f.streamlit.app](https://watertankproblem-ldkufrjegqdt3dmk4ym23f.streamlit.app/)
+- 🌐 **Web App:** [akashbv6680.github.io/WaterTankProblem](https://akashbv6680.github.io/WaterTankProblem/)
+- 📄 **GitHub:** [github.com/akashBv6680/WaterTankProblem](https://github.com/akashBv6680/WaterTankProblem)
+
 
 ## 📋 Problem Statement
 
